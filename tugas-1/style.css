@@ -21,7 +21,7 @@ body {
 
 /* Class selector (.) diawali dengan titik, menargetkan elemen dengan atribut class="site-header" */
 .site-header {
-    background: #f44242;
+    background: #4245f4;
     color: rgb(255, 255, 255);
     /* Teks dalam header berwarna putih */
     /* Jarak ruang di dalam batas elemen: 1.5rem bagian atas-bawah, 1rem kiri-kanan */
@@ -113,7 +113,7 @@ select:focus {
     /* outline dinonaktifkan untuk menghilangkan border glow standar bawaan browser... */
     outline: none;
     /* lalu diganti dengan styling border biru buatan kita sendiri */
-    border-color: #4285f4;
+    border-color: #429ef4;
     box-shadow: 0 0 0 2px rgba(66, 133, 244, 0.15);
 }
 
